@@ -11,7 +11,7 @@
 
     <!-- Project -->
     <PropertyGroup>
-        <TargetFramework>net10.0</TargetFramework>
+        <TargetFramework>net11.0</TargetFramework>
         <AssemblyName>Veldrith.MetalBindings</AssemblyName>
         <PackageId>Veldrith.MetalBindings</PackageId>
         <Version>1.0.0</Version>
@@ -19,7 +19,7 @@
         <Description>Native Metal interop bindings used by the Veldrith backend abstraction layer.</Description>
         <PackageTags>Graphics Backend Abstraction Metal Bindings Rendering</PackageTags>
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-        <LangVersion>14</LangVersion>
+        <LangVersion>15</LangVersion>
     </PropertyGroup>
 
     <!-- NuGet -->

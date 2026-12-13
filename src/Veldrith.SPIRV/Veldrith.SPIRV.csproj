@@ -11,7 +11,7 @@
 
     <!-- Project -->
     <PropertyGroup>
-        <TargetFramework>net10.0</TargetFramework>
+        <TargetFramework>net11.0</TargetFramework>
         <AssemblyName>Veldrith.SPIRV</AssemblyName>
         <PackageId>Veldrith.SPIRV</PackageId>
         <Version>1.0.0</Version>
@@ -22,7 +22,7 @@
         <IsPackable>true</IsPackable>
         <Description>SPIR-V shader compilation and cross-compilation support for the Veldrith backend abstraction layer.</Description>
         <PackageTags>Graphics Backend Abstraction SPIRV Shader Compiler Vulkan Direct3D Metal GLSL</PackageTags>
-        <LangVersion>14</LangVersion>
+        <LangVersion>15</LangVersion>
     </PropertyGroup>
 
     <!-- NuGet -->
@@ -49,9 +49,9 @@
 
     <!-- Libraries -->
     <ItemGroup>
-        <PackageReference Include="Vortice.ShaderCompiler" Version="1.9.0" />
-        <PackageReference Include="Vortice.SPIRV" Version="1.0.6" />
-        <PackageReference Include="Vortice.SpirvCross" Version="1.6.0" />
+        <PackageReference Include="Vortice.ShaderCompiler" Version="1.10.0" />
+        <PackageReference Include="Vortice.SPIRV" Version="1.0.7" />
+        <PackageReference Include="Vortice.SpirvCross" Version="1.7.0" />
     </ItemGroup>
 
 </Project>
